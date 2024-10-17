@@ -107,7 +107,7 @@ GET /api/denouncedRegister/getDenouncedRegister/60e7143f50a2672b8d7f1234
 #### Listar Registros de Denunciados (GET /api/denouncedRegister/listDenouncedRegisters)
 **Ejemplo de Solicitud**:
 ```http
-GET /api/denouncedRegister/listDenouncedRegisters?filter={}&pagination={"skip":0,"limit":10}
+GET /api/denouncedRegister/listDenouncedRegisters?filter={"ticketId":"66f9e5dabedde5696501cd02"}&pagination={"skip":0,"limit":10}
 ```
 **Ejemplo de respuesta**:
 ```json
