@@ -93,7 +93,7 @@ GET /api/historico/getHistorico/60e7143f50a2672b8d7f1234
 #### Listar Entradas del Histórico (GET /api/historico/listHistoricoEntries)
 **Ejemplo de Solicitud**:
 ```http
-GET /api/historico/listHistoricoEntries?filter={}&pagination={"skip":0,"limit":10}
+GET /api/historico/listHistoricoEntries?filter={"ticketId":"66f9e5dabedde5696501cd02"}&pagination={"skip":0,"limit":10}
 ```
 **Ejemplo de respuesta**:
 ```json
