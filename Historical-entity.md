@@ -1,7 +1,7 @@
 ## **Documentación del API para el Histórico de Tickets de Violencia de Género**
 
 ### **Información General**
-- **Nombre de la API**: Histórico de Tickets de Violencia de Género
+- **Nombre de la API**: Historico
 - **Versión**: 1.0
 - **Descripción**: API para gestionar el historial de acciones realizadas sobre los tickets relacionados con casos de violencia de género en la universidad.
 - **Requiere autenticación**: Sí
