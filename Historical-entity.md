@@ -11,8 +11,6 @@
 |--------|-------------------------------|----------------------------------------------------------|
 | POST   | /api/historico/saveHistorico  | Crea un nuevo seguimiento para un ticket (solo administradores). |
 | GET    | /api/historico/getHistorico/:ticketId | Obtiene el historial de un ticket específico.          |
-| PUT    | /api/historico/updateHistoricoEntry | Actualiza una entrada del histórico.                   |
-| GET    | /api/historico/listHistoricoEntries | Lista todas las entradas del histórico.                |
 | DELETE | /api/historico/deleteHistoricoEntry | Elimina una entrada del histórico.                     |
 
 ### **Parámetros de Entrada**
@@ -53,52 +51,6 @@ GET /api/historico/getHistorico/60e7143f50a2672b8d7f1234
 ```json
 {
   "historico": [
-    {
-      "_id": "60e7143f50a2672b8d7f5678",
-      "ticketId": "60e7143f50a2672b8d7f1234",
-      "actionTaken": "Notificación a la víctima sobre el seguimiento del caso",
-      "notes": "Se informó a la víctima sobre los próximos pasos a seguir.",
-      "actionBy": "60e7143f50a2672b8d7f8888",
-      "actionDate": "2024-10-16T06:00:00.000Z"
-    }
-  ]
-}
-```
-
-#### Actualizar Entrada del Histórico (PUT /api/historico/updateHistoricoEntry)
-**Body**:
-```json
-{
-  "historicoId": "60e7143f50a2672b8d7f5678",
-  "updatedData": {
-    "notes": "La víctima ha sido referida a servicios de apoyo psicológico."
-  }
-}
-```
-**Ejemplo de respuesta**:
-```json
-{
-  "message": "Entrada de histórico actualizada",
-  "updatedHistorico": {
-    "_id": "60e7143f50a2672b8d7f5678",
-    "ticketId": "60e7143f50a2672b8d7f1234",
-    "actionTaken": "Notificación a la víctima sobre el seguimiento del caso",
-    "notes": "La víctima ha sido referida a servicios de apoyo psicológico.",
-    "actionBy": "60e7143f50a2672b8d7f8888",
-    "actionDate": "2024-10-16T06:00:00.000Z"
-  }
-}
-```
-
-#### Listar Entradas del Histórico (GET /api/historico/listHistoricoEntries)
-**Ejemplo de Solicitud**:
-```http
-GET /api/historico/listHistoricoEntries?filter={"ticketId":"66f9e5dabedde5696501cd02"}&pagination={"skip":0,"limit":10}
-```
-**Ejemplo de respuesta**:
-```json
-{
-  "historicoEntries": [
     {
       "_id": "60e7143f50a2672b8d7f5678",
       "ticketId": "60e7143f50a2672b8d7f1234",
