@@ -13,6 +13,7 @@
 | PUT    | /api/ticket/updateTicket      | Actualiza un ticket existente (solo si el estado es "Creado"). |
 | PUT    | /api/ticket/updateTicketStatus | Cambia el estado de un ticket (solo administradores). |
 | GET    | /api/ticket/my-tickets        | Obtiene todos los tickets creados por el usuario.    |
+| DELETE | /api/ticket/deleteTicket | Elimina un ticket por su ID. |
 
 ### **Parámetros de Entrada**
 
@@ -126,6 +127,20 @@ GET /api/ticket/my-tickets
   ]
 }
 ```
+#### Eliminar Ticket (DELETE /api/ticket/deleteTicket)**
+**Body**:
+```json
+{
+  "ticketId": "66f9e5dabedde5696501cd02"
+}
+```
+- **Ejemplo de respuesta:**
+```json
+{
+  "message": "Ticket eliminado",
+  "deletedTicketId": "66f9e5dabedde5696501cd02"
+}
+```
 
 ### **Consideraciones Adicionales**
 - **Autenticación**: Todos los endpoints requieren un token JWT válido en el header `Authorization`.
@@ -141,3 +156,5 @@ GET /api/ticket/my-tickets
   - No se puede actualizar un ticket que no esté en estado "Creado".
 - **404**: Usuario o ticket no encontrado.
 - **400**: Faltan campos requeridos.
+
+
