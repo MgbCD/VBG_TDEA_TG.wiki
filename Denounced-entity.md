@@ -12,7 +12,6 @@
 | POST   | /api/denouncedRegister/saveDenouncedRegister | Crea un nuevo registro de denunciado (solo administradores). |
 | GET    | /api/denouncedRegister/getDenouncedRegister/:ticketId | Obtiene el registro de un denunciado por ticket específico. |
 | PUT    | /api/denouncedRegister/updateDenouncedRegister | Actualiza un registro de denunciado.                   |
-| GET    | /api/denouncedRegister/listDenouncedRegisters | Lista todos los registros de denunciados.              |
 | DELETE | /api/denouncedRegister/deleteDenouncedRegister | Elimina un registro de denunciado.                     |
 
 ### **Parámetros de Entrada**
@@ -101,31 +100,6 @@ GET /api/denouncedRegister/getDenouncedRegister/60e7143f50a2672b8d7f1234
     "createdAt": "2024-10-16T06:00:00.000Z",
     "createdBy": "60e7143f50a2672b8d7f8888"
   }
-}
-```
-
-#### Listar Registros de Denunciados (GET /api/denouncedRegister/listDenouncedRegisters)
-**Ejemplo de Solicitud**:
-```http
-GET /api/denouncedRegister/listDenouncedRegisters?filter={"ticketId":"66f9e5dabedde5696501cd02"}&pagination={"skip":0,"limit":10}
-```
-**Ejemplo de respuesta**:
-```json
-{
-  "denouncedRegisters": [
-    {
-      "_id": "60e7143f50a2672b8d7f5678",
-      "ticketId": "60e7143f50a2672b8d7f1234",
-      "denouncedName": "Juan Pérez",
-      "denouncedId": "12345678",
-      "denouncedPhone": "555-5678",
-      "denouncedEmail": "juan.perez@example.com",
-      "relationshipWithVictim": "Expareja",
-      "additionalInfo": "Se sospecha de violencia física.",
-      "createdAt": "2024-10-16T06:00:00.000Z",
-      "createdBy": "60e7143f50a2672b8d7f8888"
-    }
-  ]
 }
 ```
 
